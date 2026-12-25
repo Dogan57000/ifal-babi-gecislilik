@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bu veri setini veya dijital ekleri kullanırsanız lütfen aşağıdaki şekilde atıf yapınız."
+title: "Arap Dilinde Geçişlilik ve İf‘âl Bâbı: 185 Çift Çatılı Fiil ve 1.493 Anlam Birimi Açık Veri Seti"
+type: dataset
+authors:
+  - family-names: "Fırıncı"
+    given-names: "Doğan"
+repository-code: "https://github.com/Dogan57000/ifal-babi-gecislilik"
+url: "https://github.com/Dogan57000/ifal-babi-gecislilik"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-25"
+keywords:
+  - Arabic linguistics
+  - transitivity
+  - if'al pattern
+  - Form IV verbs
+  - ambitransitivity
+  - lexical dataset
+  - quantitative morphology
