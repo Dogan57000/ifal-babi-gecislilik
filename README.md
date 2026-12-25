@@ -25,7 +25,7 @@ Bu depo, ilgili monografide sunulan tüm nicel tabloların (`Tablo 1–11`), ça
 * **Doğrudan Nesnesiz İf‘âl Payı (`Tablo 8`):** İf‘âl anlamlarının **`%46,9`**’u (`366/781` = `194` salt lâzım `[%24,8]` + `172` yalnızca harf-i cerle müteaddî `[%22,0]`) doğrudan mansûb mef‘ûlün bih almamaktadır.
 * **Harf-i Cer Dağılımı (`Tablo 9`, $n = 172$):** `بِـ` (`56`; `%32,6`), `فِي` (`39`; `%22,7`), `عَلَى` (`32`; `%18,6`), `لِـ` (`14`; `%8,1`), `إِلَى` (`13`; `%7,6`), `مِنْ` (`10`; `%5,8`), `عَنْ` (`8`; `%4,7`). İlk üç edat toplamın `%73,8`’ini oluşturur.
 * **15 Semantik İşlev Dağılımı (`Tablo 10` & `EK 4.1`, $n = 781$):** **Ta‘diye** `285` anlam (**`%36,5`**) ile en büyük tekil kategori iken, **`%63,5`**’lik çoğunluk (`496` anlam) *İzhâr ve İbrâz* (`99`), *Sayrûret / İsimden Türetim* (`82`), *Kesret ve Mübâlağa* (`72`), *Sayrûret / İzhâr* (`52`), *Taḍmîn* (`40`), *Temkîn ve İ‘tâ* (`40`), *Mücerrede Muvâfakat* (`36`), *Duhûl* (`26`), *Selb ve İzâle* (`18`), *İstihkâk ve Haynûnet* (`14`), *Vicdân / Musâdefe* (`9`) ve *Mutâvaat / Şâz Lâzımlaşma* (`8`) kategorilerine dağılmaktadır.
-* **Sülâsî Bâb × İf‘âl Ta‘diye (`Bölüm 2.4.2`):** $\chi^2(5, N = 781) = 17,05$, $p = 0,0044$, Cramér’s $V = 0,148$ (100.000 tekrarlı Monte Carlo tam testi $p_{\text{exact}} = 0,0041$).
+* **Sülâsî Bâb × İf‘âl Ta‘diye (`Bölüm 2.4.2`):** $\chi^2(5, N = 781) = 19,64$, $p = 0,0015$, Cramér’s $V = 0,159$ (nihai klasik sarf tahkikli dağılım: `63 + 52 + 26 + 34 + 8 + 2 = 185`).
 
 ---
 
