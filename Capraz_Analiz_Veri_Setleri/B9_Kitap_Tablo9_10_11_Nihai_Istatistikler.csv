@@ -1,0 +1,37 @@
+﻿Bolum_Tablo,Kategori_veya_Edat,Sulasi_Sayi,Sulasi_Yuzde,Ifal_Sayi,Ifal_Yuzde,Fark_veya_Aciklama
+Tablo 8 — Çatı Dağılımı,Doğrudan Müteaddî (1 Mef‘ûllü),195,27.4,303,38.8,"+11,4 puan"
+Tablo 8 — Çatı Dağılımı,Doğrudan Müteaddî (1 Mef‘ûllü) + Harf-i Cerli,43,6.0,95,12.2,"+6,2 puan"
+Tablo 8 — Çatı Dağılımı,Doğrudan Müteaddî (2 Mef‘ûllü),12,1.7,17,2.2,"+0,5 puan"
+Tablo 8 — Çatı Dağılımı,Salt Lâzım (Mef‘ûlün Bihsiz),250,35.1,194,24.8,"-10,3 puan"
+Tablo 8 — Çatı Dağılımı,Lâzım — Harf-i Cerle Müteaddî,212,29.8,172,22.0,"-7,8 puan"
+Tablo 8 — Toplam,TOPLAM ANLAM BİRİMİ,712,100.0,781,100.0,"Toplam 1.493 anlam birimi (2×2 χ²=48,99, p<0,0001, V=0,181, OR=2,10; 5×2 χ²=52,03)"
+Tablo 9 — Harf-i Cer Dağılımı (172),بِـ (Bâ),—,—,56,32.6,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),فِي (Fî),—,—,39,22.7,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),عَلَى (Alâ),—,—,32,18.6,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),لِـ (Lâm),—,—,14,8.1,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),إِلَى (İlâ),—,—,13,7.6,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),مِنْ (Min),—,—,10,5.8,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Harf-i Cer Dağılımı (172),عَنْ (An),—,—,8,4.7,Yalnızca harf-i cerle müteaddî if‘âl
+Tablo 9 — Toplam,TOPLAM HARF-İ CERLİ İF‘ÂL,—,—,172,100.0,"781 if‘âl anlamının %22,0’ı (İlk 3 edat: 127/172 = %73,8)"
+Tablo 10 — Semantik İşlev Dağılımı (781),Ta‘diye (Geçişlilik / Ettirgenlik),—,—,285,36.5,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),İzhâr ve İbrâz,—,—,99,12.7,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Sayrûret / İsimden Türetim,—,—,82,10.5,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Kesret ve Mübâlağa,—,—,72,9.2,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Sayrûret / İzhâr (Bileşik),—,—,52,6.7,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Taḍmîn,—,—,40,5.1,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Temkîn ve İ‘tâ,—,—,40,5.1,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Mücerrede Muvâfakat,—,—,36,4.6,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Duhûl (Mekân / Zaman),—,—,26,3.3,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Selb ve İzâle,—,—,18,2.3,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),İstihkâk ve Haynûnet,—,—,14,1.8,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Vicdân / Musâdefe,—,—,9,1.2,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),Mutâvaat / Şâz Lâzımlaşma,—,—,8,1.0,185 çift çatılı if‘âl fiili
+Tablo 10 — Semantik İşlev Dağılımı (781),İstif‘âl Manası ve Duâ,—,—,0,0.0,Tablo 061/2’de İ‘tâ ile bileşik; müstakil satır: 0
+Tablo 10 — Semantik İşlev Dağılımı (781),Ta‘rîz (Arz / Maruz Bırakma),—,—,0,0.0,Tek bâblı çift çatılı veri kümesinde müstakil satır: 0
+Tablo 10 — Toplam,TOPLAM İF‘ÂL ANLAMI,—,—,781,100.0,"Ta‘diye %36,5 (285) vs. Ta‘diye Dışı %63,5 (496)"
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,1. Bâb (فَعَلَ - يَفْعُلُ),—,—,91,32.4,Toplam 281 if‘âl anlamı içinde 91 ta‘diye
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,2. Bâb (فَعَلَ - يَفْعِلُ),—,—,92,44.2,Toplam 208 if‘âl anlamı içinde 92 ta‘diye
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,3. Bâb (فَعَلَ - يَفْعَلُ),—,—,25,23.8,Toplam 105 if‘âl anlamı içinde 25 ta‘diye
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,4. Bâb (فَعِلَ - يَفْعَلُ),—,—,58,40.3,Toplam 144 if‘âl anlamı içinde 58 ta‘diye
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,5. Bâb (فَعُلَ - يَفْعُلُ),—,—,17,45.9,Toplam 37 if‘âl anlamı içinde 17 ta‘diye
+Bölüm 2.4.2 — Sülâsî Bâba Göre Ta‘diye,6. Bâb (فَعِلَ - يَفْعِلُ),—,—,2,33.3,"Toplam 6 if‘âl anlamı içinde 2 ta‘diye (χ²(5)=17,05, p=0,0044, V=0,148)"
