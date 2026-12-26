@@ -1,0 +1,8 @@
+Analiz,Kapsam,Deger,Guven_Araligi_%95,Test_Istatistigi,p,Aciklama
+Esleştirilmis isaret testi (kok duzeyi),185 kok,Ortalama dogrudan muteaddilik: sulasi %36.1 -> if'al %54.3,,z = 4.62 (118 artis / 56 azalis / 11 esit),< 0.0001,Sureklilik duzeltmeli; kitap 2.2
+Kume dayanikli oran - sulasi dogrudan muteaddilik,712 anlam / 185 kok,%35.1,%29.0 - %41.2,,,Huber-White kume SE; kitap 2.2
+Kume dayanikli oran - if'al dogrudan muteaddilik,781 anlam / 185 kok,%53.1,%49.5 - %56.8,,,Huber-White kume SE; kitap 2.2
+Ta'diye galiben testi,781 if'al anlami / 185 kok,%36.5 (285/781),%32.1 - %40.9,z = -6.06 (H0: %50),< 0.0001,Kitap 2.3
+Lojistik Model 1 - Sulasi tabanda dogrudan muteaddilik,781 / 185 kume,OR = 0.41,0.28 - 0.59,,< 0.0001,Kume dayanikli SE; kitap 2.4.2
+Lojistik Model 1 - Sulasi 2. bab,781 / 185 kume,OR = 1.66,1.06 - 2.59,,0.026,Kume dayanikli SE (standart model p = 0.0088); kitap 2.4.2
+Ittisa duyarlilik analizi,Tablo 009/3; 040/1; 151/1 lazim sayildi,Sulasi %34.7 -> if'al %53.1 (+18.4 puan),,chi2(1) = 51.35; OR = 2.13,< 0.0001,Kitap Giris 3.4
