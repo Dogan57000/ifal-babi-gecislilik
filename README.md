@@ -54,6 +54,7 @@ Veriler hem **insan okuyucu / hakem incelemesi (`.xlsx`)** hem de **R, Python, S
 | `B7_185_Fiil_1493_Anlam_v22_Mikro_Veri.csv` | **Ana Mikro Veri Tabanı (`1.493` satır = `712` sülâsî + `781` if‘âl):** Kitabın `001–185` tablo düzeniyle birebir eşitlenmiş çatı (`Tablo 8`), harf-i cer (`Tablo 9`), semantik işlev (`Tablo 10`) ve i‘râb çözümlemeleri. |
 | `B8_185_Fiil_Morfo_Sentaktik_Sentez_Ozeti.csv` | `185` fiil tablosunun morfo-sentaktik sentez özetleri. |
 | `B9_Kitap_Tablo9_10_11_Nihai_Istatistikler.csv` | Kitaptaki `Tablo 8`, `Tablo 9`, `Tablo 10` ve `Bölüm 2.4.2` bâb × ta‘diye özet istatistik tablosu. |
+| `B10_Kok_Duzeyi_Dayaniklilik_Analizleri.csv` | Kök düzeyinde eşleştirilmiş işaret testi, 185 köke göre kümelenmiş (Huber-White) güven aralıkları, `Ta‘diye ġāliben` testi ve ittisâ‘ duyarlılık analizi sonuçları (kitap 2.2, 2.3, 2.4.2 ve Giriş 3.4).
 
 ### `docs/` Klasörü (Eğitim ve Doğrulama Rehberi)
 | Dosya | Açıklama |
@@ -67,3 +68,16 @@ Veriler hem **insan okuyucu / hakem incelemesi (`.xlsx`)** hem de **R, Python, S
 Bu veri setini akademik çalışmalarınızda kullanırken lütfen aşağıdaki biçimde atıfta bulununuz (veya GitHub’daki **"Cite this repository"** düğmesini kullanınız):
 
 > Fırıncı, Doğan. *Arap Dilinde Geçişlilik ve İf‘âl Bâbı: Kuram, Çift Çatılılık ve 185 Fiil Üzerinde Sözlük-Tabanlı Bir İnceleme — Açık Veri Seti ve Dijital Ekler*. GitHub, 2026. https://github.com/Dogan57000/ifal-babi-gecislilik
+
+
+---
+
+## 4. Kaynak Beyanı / Data Source Statement
+
+Mu‘cemü’l-Ġanî ez-Zâhir’e ait madde başları, anlam açıklamaları, örnek cümleler ve geçişlilik etiketleri, sözlüğün kamuya açık çevrimiçi sürümlerini barındıran [www.almaany.com](https://www.almaany.com), [almougem.com](https://almougem.com) ve [quranpedia.net](https://quranpedia.net) adreslerinden derlenmiştir. Sözlüğe ait bütün haklar hak sahiplerine aittir; bu depodaki türetilmiş veriler yalnızca bilimsel inceleme ve doğrulama amacıyla paylaşılmaktadır.
+
+## 5. Yazar / Author
+
+Doç. Dr. Doğan Fırıncı — Sinop Üniversitesi, İlahiyat Fakültesi
+- ORCID: https://orcid.org/0000-0001-7245-7008
+- E-posta: dfirinci@gmail.com
