@@ -5,11 +5,14 @@ type: dataset
 authors:
   - family-names: "Fırıncı"
     given-names: "Doğan"
+    email: "dfirinci@gmail.com"
+    orcid: "https://orcid.org/0000-0001-7245-7008"
+    affiliation: "Sinop Üniversitesi, İlahiyat Fakültesi"
 repository-code: "https://github.com/Dogan57000/ifal-babi-gecislilik"
 url: "https://github.com/Dogan57000/ifal-babi-gecislilik"
 license: CC-BY-4.0
-version: "1.0.0"
-date-released: "2026-12-25"
+version: "1.1.0"
+date-released: "2026-12-26"
 keywords:
   - Arabic linguistics
   - transitivity
